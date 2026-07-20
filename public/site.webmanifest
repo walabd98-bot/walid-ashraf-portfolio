@@ -1,0 +1,16 @@
+{
+  "name": "Walid Ashraf - Frontend Developer",
+  "short_name": "Walid Ashraf",
+  "description": "Professional Frontend Developer specializing in modern web applications, business systems, and premium digital experiences.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#6366F1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+/* ============================================
+   RTL SUPPORT
+   ============================================ */
+
+[dir="rtl"] {
+  /* === Text Alignment === */
+  text-align: right;
+}
+
+[dir="rtl"] .text-left {
+  text-align: right;
+}
+
+[dir="rtl"] .text-right {
+  text-align: left;
+}
+
+/* === Flex Direction === */
+[dir="rtl"] .flex-row {
+  flex-direction: row-reverse;
+}
+
+/* === Margins & Padding === */
+[dir="rtl"] .ml-auto {
+  margin-right: auto;
+  margin-left: 0;
+}
+
+[dir="rtl"] .mr-auto {
+  margin-left: auto;
+  margin-right: 0;
+}
+
+/* === Navigation === */
+[dir="rtl"] .nav-links {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-link::after {
+  transform-origin: right;
+}
+
+/* === Hero Section === */
+[dir="rtl"] .hero-content {
+  text-align: right;
+}
+
+[dir="rtl"] .hero-buttons {
+  justify-content: flex-start;
+  flex-direction: row-reverse;
+}
+
+/* === Stats === */
+[dir="rtl"] .stats-grid {
+  direction: rtl;
+}
+
+/* === Services === */
+[dir="rtl"] .service-card {
+  text-align: right;
+}
+
+[dir="rtl"] .service-icon {
+  margin-left: var(--space-lg);
+  margin-right: 0;
+}
+
+/* === Portfolio === */
+[dir="rtl"] .project-card {
+  text-align: right;
+}
+
+[dir="rtl"] .project-tags {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .project-actions {
+  flex-direction: row-reverse;
+}
+
+/* === Contact Form === */
+[dir="rtl"] .form-group label {
+  text-align: right;
+}
+
+[dir="rtl"] .form-input {
+  text-align: right;
+}
+
+/* === Footer === */
+[dir="rtl"] .footer-links {
+  text-align: right;
+}
+
+[dir="rtl"] .footer-social {
+  flex-direction: row-reverse;
+}
+
+/* === Skills === */
+[dir="rtl"] .skills-grid {
+  direction: rtl;
+}
+
+/* === About === */
+[dir="rtl"] .about-content {
+  text-align: right;
+}
+
+/* === Buttons === */
+[dir="rtl"] .btn-icon {
+  margin-right: 0;
+  margin-left: var(--space-sm);
+}
+
+/* === Stats Counter === */
+[dir="rtl"] .stat-item {
+  text-align: center;
+}
+
+/* === Cards === */
+[dir="rtl"] .card-content {
+  text-align: right;
+}
+
+/* === Gallery === */
+[dir="rtl"] .gallery-grid {
+  direction: rtl;
+}
+
+/* === Breadcrumbs === */
+[dir="rtl"] .breadcrumb {
+  direction: rtl;
+}
+
+[dir="rtl"] .breadcrumb-separator {
+  transform: rotate(180deg);
+}
+
+/* === Tags === */
+[dir="rtl"] .tags-list {
+  flex-direction: row-reverse;
+}
+
+/* === Form Input Groups === */
+[dir="rtl"] .input-group {
+  direction: rtl;
+}
+
+/* === Filter Buttons === */
+[dir="rtl"] .filter-buttons {
+  flex-direction: row-reverse;
+}
+
+/* === Search Input === */
+[dir="rtl"] .search-input {
+  padding-right: var(--space-xl);
+  padding-left: var(--space-md);
+}
+
+[dir="rtl"] .search-icon {
+  right: var(--space-md);
+  left: auto;
+}
+
+/* === Back to Top === */
+[dir="rtl"] .back-to-top {
+  right: auto;
+  left: var(--space-xl);
+}
+
+/* === Scroll Progress === */
+[dir="rtl"] .scroll-progress {
+  transform-origin: right;
+}
+
+/* === Sort Controls === */
+[dir="rtl"] .sort-controls {
+  flex-direction: row-reverse;
+}
